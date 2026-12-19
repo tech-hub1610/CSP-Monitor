@@ -1,0 +1,2 @@
+-keep class com.cspmonitor.app.data.backup.** { *; }
+-keepclassmembers class * extends androidx.room.RoomDatabase { <init>(); }

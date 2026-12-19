@@ -1,0 +1,22 @@
+{
+  "versionCode": 6,
+  "versionName": "1.2.3",
+  "apkUrl": "https://filebin.net/csp-monitor-b510e8a5/CSP-Monitor-1.2.3.bin",
+  "apkUrls": [
+    "https://filebin.net/csp-monitor-b510e8a5/CSP-Monitor-1.2.3.bin",
+    "https://files.catbox.moe/z90t5n.apk"
+  ],
+  "sha256": "71063d0bddf4a7eebfefb7eced00b135de70f079cdfe4a31bfb8ead4f9a229f6",
+  "sizeBytes": 17816510,
+  "notes": [
+    "CSP Audit findings",
+    "Raise findings from submitted audits",
+    "Status lifecycle with mandatory closure remarks",
+    "Corrective action trail with assignee and due date",
+    "Findings screen with filters and summary",
+    "Backup format v3 includes findings and actions",
+    "Database v7 additive migration"
+  ],
+  "mandatory": false,
+  "publishedAt": "2026-11-29"
+}

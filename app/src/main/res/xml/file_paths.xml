@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="exports_cache" path="exports/" />
+    <cache-path name="updates_cache" path="updates/" />
+    <files-path name="exports_files" path="exports/" />
+    <files-path name="backups_files" path="backups/" />
+    <files-path name="audit_evidence" path="audit_evidence/" />
+    <external-path name="external_downloads" path="Download/" />
+    <external-files-path name="external_files_downloads" path="Download/" />
+</paths>
